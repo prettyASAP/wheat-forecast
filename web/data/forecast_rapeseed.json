@@ -1,11 +1,11 @@
 {
  "crop": "repce",
  "crop_year": 2027,
- "updated_at": "2026-12-04",
- "weather_known_until": "2026-12-10",
- "weather_observed_until": "2026-12-03",
+ "updated_at": "2026-12-05",
+ "weather_known_until": "2026-12-11",
+ "weather_observed_until": "2026-12-04",
  "season_start": "2026-09-01",
- "days_to_season_end": 208,
+ "days_to_season_end": 207,
  "unit": "t/ha",
  "band": "80%",
  "method": "trend",
@@ -24,15 +24,15 @@
   "weights": "2025. évi vármegyei betakarított területek, Budapest nélkül",
   "model_error_pct": 12.7,
   "value": {
-   "price_huf_per_t": 199760,
+   "price_huf_per_t": 200160,
    "price_year": 2026,
    "price_phrase": "a 2026. nov. 2. és nov. 29. közötti termelői átlagáron",
    "area_ha": 143148,
    "area_year": 2025,
    "production_mt": 0.47,
-   "production_value_bn_huf": 94.5,
+   "production_value_bn_huf": 94.7,
    "trend_gap_bn_huf": -1.2,
-   "note": "ár: repcemag termelői ára, 4 jegyzett hét átlaga (2026-11-02 – 2026-11-29), 541.04 EUR/t × 369.21 Ft/EUR (MNB hivatalos középárfolyam, 2026-12-03); terület: a 2025. évi betakarított terület (az idei hivatalos adat még nem ismert)"
+   "note": "ár: repcemag termelői ára, 4 jegyzett hét átlaga (2026-11-02 – 2026-11-29), 541.04 EUR/t × 369.95 Ft/EUR (MNB hivatalos középárfolyam, 2026-12-04); terület: a 2025. évi betakarított terület (az idei hivatalos adat még nem ismert)"
   }
  },
  "scenarios": null,
@@ -46,10 +46,10 @@
    "high": null,
    "weather_todate": {
     "prec_total_mm": 176.1,
-    "wb_total_mm": -11.7,
+    "wb_total_mm": -12.0,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1048.0
+    "gdd_total": 1047.0
    },
    "note": "nincs becslés — elhanyagolható termőterület"
   },
@@ -61,8 +61,8 @@
    "low": 2.29,
    "high": 3.68,
    "weather_todate": {
-    "prec_total_mm": 174.6,
-    "wb_total_mm": -14.4,
+    "prec_total_mm": 174.5,
+    "wb_total_mm": -15.1,
     "heat_days": 0,
     "frost_days_winter": 0,
     "gdd_total": 1010.0
@@ -79,10 +79,10 @@
    "high": 4.27,
    "weather_todate": {
     "prec_total_mm": 179.3,
-    "wb_total_mm": -14.9,
+    "wb_total_mm": -15.5,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1068.0
+    "gdd_total": 1069.0
    },
    "value_bn_huf": 6.6,
    "trend_gap_bn_huf": 0.0
@@ -95,11 +95,11 @@
    "low": 2.25,
    "high": 3.8,
    "weather_todate": {
-    "prec_total_mm": 173.0,
-    "wb_total_mm": -17.8,
+    "prec_total_mm": 173.2,
+    "wb_total_mm": -17.9,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1008.0
+    "gdd_total": 1009.0
    },
    "value_bn_huf": 0.9,
    "trend_gap_bn_huf": 0.0
@@ -112,8 +112,8 @@
    "low": 2.12,
    "high": 3.64,
    "weather_todate": {
-    "prec_total_mm": 178.4,
-    "wb_total_mm": 10.9,
+    "prec_total_mm": 178.5,
+    "wb_total_mm": 10.6,
     "heat_days": 0,
     "frost_days_winter": 0,
     "gdd_total": 924.0
@@ -129,11 +129,11 @@
    "low": 2.61,
    "high": 3.92,
    "weather_todate": {
-    "prec_total_mm": 149.8,
-    "wb_total_mm": -51.3,
+    "prec_total_mm": 150.1,
+    "wb_total_mm": -51.2,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1084.0
+    "gdd_total": 1085.0
    },
    "value_bn_huf": 4.4,
    "trend_gap_bn_huf": 0.0
@@ -146,8 +146,8 @@
    "low": 2.63,
    "high": 3.99,
    "weather_todate": {
-    "prec_total_mm": 177.8,
-    "wb_total_mm": 6.3,
+    "prec_total_mm": 177.9,
+    "wb_total_mm": 6.2,
     "heat_days": 0,
     "frost_days_winter": 0,
     "gdd_total": 1022.0
@@ -164,7 +164,7 @@
    "high": 4.21,
    "weather_todate": {
     "prec_total_mm": 200.6,
-    "wb_total_mm": 31.4,
+    "wb_total_mm": 31.3,
     "heat_days": 0,
     "frost_days_winter": 0,
     "gdd_total": 1031.0
@@ -180,8 +180,8 @@
    "low": 2.74,
    "high": 4.21,
    "weather_todate": {
-    "prec_total_mm": 241.7,
-    "wb_total_mm": 59.8,
+    "prec_total_mm": 242.1,
+    "wb_total_mm": 59.9,
     "heat_days": 0,
     "frost_days_winter": 0,
     "gdd_total": 1051.0
@@ -198,7 +198,7 @@
    "high": 4.1,
    "weather_todate": {
     "prec_total_mm": 217.3,
-    "wb_total_mm": 36.5,
+    "wb_total_mm": 36.2,
     "heat_days": 0,
     "frost_days_winter": 0,
     "gdd_total": 1043.0
@@ -215,10 +215,10 @@
    "high": 4.42,
    "weather_todate": {
     "prec_total_mm": 215.0,
-    "wb_total_mm": 24.2,
+    "wb_total_mm": 23.6,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1036.0
+    "gdd_total": 1037.0
    },
    "value_bn_huf": 5.1,
    "trend_gap_bn_huf": 0.0
@@ -232,7 +232,7 @@
    "high": 3.73,
    "weather_todate": {
     "prec_total_mm": 162.9,
-    "wb_total_mm": -14.7,
+    "wb_total_mm": -15.2,
     "heat_days": 0,
     "frost_days_winter": 0,
     "gdd_total": 1012.0
@@ -249,10 +249,10 @@
    "high": 3.56,
    "weather_todate": {
     "prec_total_mm": 169.3,
-    "wb_total_mm": -13.1,
+    "wb_total_mm": -13.5,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1037.0
+    "gdd_total": 1036.0
    },
    "value_bn_huf": 4.2,
    "trend_gap_bn_huf": 0.0
@@ -266,7 +266,7 @@
    "high": 3.7,
    "weather_todate": {
     "prec_total_mm": 170.0,
-    "wb_total_mm": -7.1,
+    "wb_total_mm": -7.6,
     "heat_days": 0,
     "frost_days_winter": 0,
     "gdd_total": 914.0
@@ -283,10 +283,10 @@
    "high": 3.8,
    "weather_todate": {
     "prec_total_mm": 185.1,
-    "wb_total_mm": 7.6,
+    "wb_total_mm": 7.0,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1043.0
+    "gdd_total": 1044.0
    },
    "value_bn_huf": 2.8,
    "trend_gap_bn_huf": 0.0
@@ -300,10 +300,10 @@
    "high": 3.52,
    "weather_todate": {
     "prec_total_mm": 188.2,
-    "wb_total_mm": -9.6,
+    "wb_total_mm": -10.2,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1097.0
+    "gdd_total": 1098.0
    },
    "value_bn_huf": 3.2,
    "trend_gap_bn_huf": 0.0
@@ -316,11 +316,11 @@
    "low": 2.52,
    "high": 3.77,
    "weather_todate": {
-    "prec_total_mm": 182.2,
-    "wb_total_mm": -1.8,
+    "prec_total_mm": 182.1,
+    "wb_total_mm": -2.5,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1024.0
+    "gdd_total": 1025.0
    },
    "value_bn_huf": 2.5,
    "trend_gap_bn_huf": 0.0
@@ -333,11 +333,11 @@
    "low": 2.58,
    "high": 3.95,
    "weather_todate": {
-    "prec_total_mm": 212.8,
-    "wb_total_mm": 8.2,
+    "prec_total_mm": 213.0,
+    "wb_total_mm": 7.9,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1097.0
+    "gdd_total": 1098.0
    },
    "value_bn_huf": 7.3,
    "trend_gap_bn_huf": 0.0
@@ -350,11 +350,11 @@
    "low": 2.46,
    "high": 3.75,
    "weather_todate": {
-    "prec_total_mm": 188.6,
-    "wb_total_mm": -17.2,
+    "prec_total_mm": 188.7,
+    "wb_total_mm": -17.6,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1153.0
+    "gdd_total": 1154.0
    },
    "value_bn_huf": 6.6,
    "trend_gap_bn_huf": 0.0
@@ -367,11 +367,11 @@
    "low": 2.18,
    "high": 3.81,
    "weather_todate": {
-    "prec_total_mm": 184.0,
-    "wb_total_mm": -8.4,
+    "prec_total_mm": 184.3,
+    "wb_total_mm": -8.6,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 1099.0
+    "gdd_total": 1100.0
    },
    "value_bn_huf": 5.8,
    "trend_gap_bn_huf": 0.0
