@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-07",
- "last_day": "2026-12-05",
+ "updated_at": "2026-12-08",
+ "last_day": "2026-12-06",
  "source": "Adatbázis: Meteorológiai Adattár, HungaroMet Nonprofit Zrt. átlagolva az egyes értékekre",
  "stations_downloaded": 295,
  "windows": {
   "2026-10-01": {
    "from": "2026-10-01",
-   "to": "2026-12-05",
-   "days": 66,
+   "to": "2026-12-06",
+   "days": 67,
    "national": {
     "mm": 143.2,
-    "n": 256
+    "n": 257
    },
    "counties": {
     "Szabolcs-Szatmár-Bereg": {
-     "mm": 134.9,
+     "mm": 135.0,
      "n": 18
     },
     "Békés": {
@@ -50,8 +50,8 @@
      "n": 11
     },
     "Fejér": {
-     "mm": 142.3,
-     "n": 8
+     "mm": 144.2,
+     "n": 9
     },
     "Bács-Kiskun": {
      "mm": 150.6,
@@ -82,7 +82,7 @@
      "n": 17
     },
     "Borsod-Abaúj-Zemplén": {
-     "mm": 128.4,
+     "mm": 128.5,
      "n": 25
     },
     "Csongrád-Csanád": {
@@ -122,15 +122,15 @@
   },
   "2026-04-01": {
    "from": "2026-04-01",
-   "to": "2026-12-05",
-   "days": 249,
+   "to": "2026-12-06",
+   "days": 250,
    "national": {
-    "mm": 281.7,
-    "n": 237
+    "mm": 281.6,
+    "n": 238
    },
    "counties": {
     "Szabolcs-Szatmár-Bereg": {
-     "mm": 271.8,
+     "mm": 271.9,
      "n": 16
     },
     "Békés": {
@@ -166,8 +166,8 @@
      "n": 11
     },
     "Fejér": {
-     "mm": 250.5,
-     "n": 7
+     "mm": 251.8,
+     "n": 8
     },
     "Bács-Kiskun": {
      "mm": 274.2,
@@ -178,7 +178,7 @@
      "n": 8
     },
     "Budapest": {
-     "mm": 235.8,
+     "mm": 235.9,
      "n": 5
     },
     "Tolna": {
@@ -211,7 +211,7 @@
     }
    },
    "model": {
-    "national": 327.5,
+    "national": 327.4,
     "counties": {
      "Szabolcs-Szatmár-Bereg": 320.8,
      "Békés": 327.4,
