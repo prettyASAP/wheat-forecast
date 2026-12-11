@@ -1,7 +1,7 @@
 {
  "crop": "kukorica",
  "crop_year": 2026,
- "updated_at": "2026-12-10",
+ "updated_at": "2026-12-11",
  "weather_known_until": "2026-09-30",
  "weather_observed_until": "2026-09-30",
  "season_start": "2026-04-01",
@@ -24,15 +24,15 @@
   "weights": "Európai Bizottság becslése",
   "model_error_pct": 19.1,
   "value": {
-   "price_huf_per_t": 84380,
+   "price_huf_per_t": 81620,
    "price_year": 2026,
-   "price_phrase": "a 2026. nov. 2. és nov. 29. közötti termelői átlagáron",
+   "price_phrase": "a 2026. nov. 9. és dec. 6. közötti termelői átlagáron",
    "area_ha": 599200,
    "area_year": 2026,
    "production_mt": 1.5,
-   "production_value_bn_huf": 126.6,
-   "trend_gap_bn_huf": -229.5,
-   "note": "ár: takarmánykukorica termelői ára, 4 jegyzett hét átlaga (2026-11-02 – 2026-11-29), 228.94 EUR/t × 368.57 Ft/EUR (MNB hivatalos középárfolyam, 2026-12-08); termés és terület: az Európai Bizottság becslése"
+   "production_value_bn_huf": 122.4,
+   "trend_gap_bn_huf": -222.0,
+   "note": "ár: takarmánykukorica termelői ára, 4 jegyzett hét átlaga (2026-11-09 – 2026-12-06), 221.61 EUR/t × 368.31 Ft/EUR (MNB hivatalos középárfolyam, 2026-12-11); termés és terület: az Európai Bizottság becslése"
   },
   "drivers": {
    "groups": [
