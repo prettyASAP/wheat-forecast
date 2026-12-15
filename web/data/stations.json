@@ -1,238 +1,238 @@
 {
- "updated_at": "2026-12-14",
- "last_day": "2026-12-13",
+ "updated_at": "2026-12-15",
+ "last_day": "2026-12-14",
  "source": "Adatbázis: Meteorológiai Adattár, HungaroMet Nonprofit Zrt. átlagolva az egyes értékekre",
  "stations_downloaded": 295,
  "windows": {
   "2026-10-01": {
    "from": "2026-10-01",
-   "to": "2026-12-13",
-   "days": 74,
+   "to": "2026-12-14",
+   "days": 75,
    "national": {
-    "mm": 151.7,
+    "mm": 152.9,
     "n": 254
    },
    "counties": {
     "Békés": {
-     "mm": 168.4,
+     "mm": 170.2,
      "n": 22
     },
     "Hajdú-Bihar": {
-     "mm": 158.9,
+     "mm": 160.4,
      "n": 15
     },
     "Szabolcs-Szatmár-Bereg": {
-     "mm": 147.3,
+     "mm": 149.4,
      "n": 18
     },
     "Borsod-Abaúj-Zemplén": {
-     "mm": 136.5,
+     "mm": 137.3,
      "n": 24
     },
     "Győr-Moson-Sopron": {
-     "mm": 110.5,
+     "mm": 113.5,
      "n": 19
     },
     "Vas": {
-     "mm": 129.5,
+     "mm": 131.3,
      "n": 8
     },
     "Zala": {
-     "mm": 160.5,
+     "mm": 160.6,
      "n": 9
     },
     "Fejér": {
-     "mm": 150.2,
+     "mm": 151.1,
      "n": 9
     },
     "Veszprém": {
-     "mm": 153.0,
+     "mm": 155.6,
      "n": 9
     },
     "Bács-Kiskun": {
-     "mm": 157.2,
+     "mm": 158.0,
      "n": 17
     },
     "Somogy": {
-     "mm": 172.0,
+     "mm": 172.3,
      "n": 11
     },
     "Komárom-Esztergom": {
-     "mm": 151.0,
+     "mm": 152.4,
      "n": 4
     },
     "Pest": {
-     "mm": 137.2,
+     "mm": 137.4,
      "n": 20
     },
     "Budapest": {
-     "mm": 144.4,
+     "mm": 145.3,
      "n": 5
     },
     "Baranya": {
-     "mm": 198.8,
+     "mm": 199.1,
      "n": 10
     },
     "Tolna": {
-     "mm": 171.0,
+     "mm": 172.5,
      "n": 8
     },
     "Jász-Nagykun-Szolnok": {
-     "mm": 165.1,
+     "mm": 166.2,
      "n": 17
     },
     "Nógrád": {
-     "mm": 132.9,
+     "mm": 133.0,
      "n": 7
     },
     "Heves": {
-     "mm": 140.9,
+     "mm": 142.1,
      "n": 9
     },
     "Csongrád-Csanád": {
-     "mm": 170.1,
+     "mm": 171.2,
      "n": 13
     }
    },
    "model": {
-    "national": 171.1,
+    "national": 173.2,
     "counties": {
-     "Békés": 196.1,
-     "Hajdú-Bihar": 183.7,
-     "Szabolcs-Szatmár-Bereg": 177.9,
-     "Borsod-Abaúj-Zemplén": 148.8,
-     "Győr-Moson-Sopron": 126.0,
-     "Vas": 136.0,
-     "Zala": 159.9,
-     "Fejér": 154.6,
-     "Veszprém": 150.6,
-     "Bács-Kiskun": 201.1,
-     "Somogy": 196.5,
-     "Komárom-Esztergom": 158.3,
-     "Pest": 156.6,
-     "Budapest": 149.9,
-     "Baranya": 228.9,
-     "Tolna": 203.7,
-     "Jász-Nagykun-Szolnok": 182.2,
-     "Nógrád": 144.0,
+     "Békés": 201.8,
+     "Hajdú-Bihar": 186.1,
+     "Szabolcs-Szatmár-Bereg": 180.2,
+     "Borsod-Abaúj-Zemplén": 149.5,
+     "Győr-Moson-Sopron": 128.1,
+     "Vas": 137.0,
+     "Zala": 160.1,
+     "Fejér": 157.5,
+     "Veszprém": 153.8,
+     "Bács-Kiskun": 202.8,
+     "Somogy": 197.2,
+     "Komárom-Esztergom": 159.4,
+     "Pest": 158.0,
+     "Budapest": 151.6,
+     "Baranya": 232.9,
+     "Tolna": 207.0,
+     "Jász-Nagykun-Szolnok": 184.3,
+     "Nógrád": 144.2,
      "Heves": 158.9,
-     "Csongrád-Csanád": 184.0
+     "Csongrád-Csanád": 187.6
     }
    }
   },
   "2026-04-01": {
    "from": "2026-04-01",
-   "to": "2026-12-13",
-   "days": 257,
+   "to": "2026-12-14",
+   "days": 258,
    "national": {
-    "mm": 289.9,
+    "mm": 291.2,
     "n": 236
    },
    "counties": {
     "Békés": {
-     "mm": 291.2,
+     "mm": 293.0,
      "n": 22
     },
     "Hajdú-Bihar": {
-     "mm": 258.0,
+     "mm": 259.6,
      "n": 13
     },
     "Szabolcs-Szatmár-Bereg": {
-     "mm": 284.2,
+     "mm": 286.3,
      "n": 16
     },
     "Borsod-Abaúj-Zemplén": {
-     "mm": 266.7,
+     "mm": 267.6,
      "n": 21
     },
     "Győr-Moson-Sopron": {
-     "mm": 268.2,
+     "mm": 271.4,
      "n": 17
     },
     "Vas": {
-     "mm": 343.1,
+     "mm": 344.9,
      "n": 8
     },
     "Zala": {
-     "mm": 411.1,
+     "mm": 411.2,
      "n": 9
     },
     "Fejér": {
-     "mm": 257.6,
+     "mm": 258.4,
      "n": 8
     },
     "Veszprém": {
-     "mm": 297.4,
+     "mm": 300.3,
      "n": 8
     },
     "Bács-Kiskun": {
-     "mm": 280.6,
+     "mm": 281.3,
      "n": 16
     },
     "Somogy": {
-     "mm": 360.9,
+     "mm": 361.2,
      "n": 11
     },
     "Komárom-Esztergom": {
-     "mm": 285.3,
+     "mm": 286.9,
      "n": 3
     },
     "Pest": {
-     "mm": 236.1,
+     "mm": 236.4,
      "n": 18
     },
     "Budapest": {
-     "mm": 243.8,
+     "mm": 244.7,
      "n": 5
     },
     "Baranya": {
-     "mm": 399.8,
+     "mm": 400.0,
      "n": 10
     },
     "Tolna": {
-     "mm": 314.3,
+     "mm": 315.7,
      "n": 6
     },
     "Jász-Nagykun-Szolnok": {
-     "mm": 269.8,
+     "mm": 270.9,
      "n": 17
     },
     "Nógrád": {
-     "mm": 269.4,
+     "mm": 269.5,
      "n": 7
     },
     "Heves": {
-     "mm": 251.6,
+     "mm": 252.8,
      "n": 8
     },
     "Csongrád-Csanád": {
-     "mm": 301.0,
+     "mm": 302.1,
      "n": 13
     }
    },
    "model": {
-    "national": 338.5,
+    "national": 340.7,
     "counties": {
-     "Békés": 347.3,
-     "Hajdú-Bihar": 329.6,
-     "Szabolcs-Szatmár-Bereg": 334.6,
-     "Borsod-Abaúj-Zemplén": 282.4,
-     "Győr-Moson-Sopron": 276.5,
-     "Vas": 375.8,
-     "Zala": 399.3,
-     "Fejér": 301.6,
-     "Veszprém": 322.6,
-     "Bács-Kiskun": 362.8,
-     "Somogy": 388.8,
-     "Komárom-Esztergom": 305.6,
-     "Pest": 289.2,
-     "Budapest": 288.8,
-     "Baranya": 447.2,
-     "Tolna": 409.4,
-     "Jász-Nagykun-Szolnok": 361.7,
-     "Nógrád": 328.5,
+     "Békés": 353.0,
+     "Hajdú-Bihar": 332.0,
+     "Szabolcs-Szatmár-Bereg": 336.9,
+     "Borsod-Abaúj-Zemplén": 283.1,
+     "Győr-Moson-Sopron": 278.6,
+     "Vas": 376.8,
+     "Zala": 399.5,
+     "Fejér": 304.5,
+     "Veszprém": 325.8,
+     "Bács-Kiskun": 364.5,
+     "Somogy": 389.5,
+     "Komárom-Esztergom": 306.7,
+     "Pest": 290.6,
+     "Budapest": 290.5,
+     "Baranya": 451.2,
+     "Tolna": 412.7,
+     "Jász-Nagykun-Szolnok": 363.8,
+     "Nógrád": 328.7,
      "Heves": 357.6,
-     "Csongrád-Csanád": 346.2
+     "Csongrád-Csanád": 349.8
     }
    }
   }
