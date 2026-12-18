@@ -1,11 +1,11 @@
 {
  "crop": "búza",
  "crop_year": 2027,
- "updated_at": "2026-12-17",
- "weather_known_until": "2026-12-23",
- "weather_observed_until": "2026-12-16",
+ "updated_at": "2026-12-18",
+ "weather_known_until": "2026-12-24",
+ "weather_observed_until": "2026-12-17",
  "season_start": "2026-10-01",
- "days_to_season_end": 195,
+ "days_to_season_end": 194,
  "unit": "t/ha",
  "band": "80%",
  "method": "weather",
@@ -13,8 +13,8 @@
  "national": {
   "predicted_yield_t_ha": 5.94,
   "pred_low_t_ha": 5.38,
-  "pred_high_t_ha": 6.49,
-  "anomaly_pct": 1.7,
+  "pred_high_t_ha": 6.5,
+  "anomaly_pct": 1.8,
   "trend_t_ha": 5.84,
   "yoy_pct": 35.6,
   "prev_year": 2026,
@@ -24,33 +24,33 @@
   "weights": "2025. évi vármegyei betakarított területek, Budapest nélkül",
   "model_error_pct": 7.6,
   "value": {
-   "price_huf_per_t": 73980,
+   "price_huf_per_t": 73770,
    "price_year": 2026,
-   "price_phrase": "a 2026. nov. 9. és dec. 6. közötti termelői átlagáron",
+   "price_phrase": "a 2026. nov. 16. és dec. 13. közötti termelői átlagáron",
    "area_ha": 1046156,
    "area_year": 2025,
    "production_mt": 6.21,
-   "production_value_bn_huf": 459.3,
-   "trend_gap_bn_huf": 7.5,
-   "note": "ár: étkezési és takarmánybúza termelői árainak átlaga, 4 jegyzett hét átlaga (2026-11-09 – 2026-12-06), 201.11 EUR/t × 367.84 Ft/EUR (MNB hivatalos középárfolyam, 2026-12-16); terület: a 2025. évi betakarított terület (az idei hivatalos adat még nem ismert)"
+   "production_value_bn_huf": 458.4,
+   "trend_gap_bn_huf": 7.9,
+   "note": "ár: étkezési és takarmánybúza termelői árainak átlaga, 4 jegyzett hét átlaga (2026-11-16 – 2026-12-13), 201.46 EUR/t × 366.2 Ft/EUR (MNB hivatalos középárfolyam, 2026-12-17); terület: a 2025. évi betakarított terület (az idei hivatalos adat még nem ismert)"
   },
   "stations": {
-   "mm": 153.7,
-   "n": 255,
+   "mm": 154.0,
+   "n": 252,
    "from": "2026-10-01",
-   "to": "2026-12-15",
+   "to": "2026-12-16",
    "source": "Adatbázis: Meteorológiai Adattár, HungaroMet Nonprofit Zrt. átlagolva az egyes értékekre",
-   "model_mm": 175.0
+   "model_mm": 174.3
   },
   "sowing": {
    "since": "2026-10-01",
-   "until": "2026-12-16",
-   "days": 77,
-   "prec_mm": 179.9,
-   "prec_normal_mm": 126.9,
-   "prec_pct_of_normal": 142,
-   "wb_mm": 89.8,
-   "wb_normal_mm": 45.9,
+   "until": "2026-12-17",
+   "days": 78,
+   "prec_mm": 178.8,
+   "prec_normal_mm": 128.7,
+   "prec_pct_of_normal": 139,
+   "wb_mm": 88.1,
+   "wb_normal_mm": 47.2,
    "years_in_normal": 27
   },
   "drivers": {
@@ -59,8 +59,8 @@
      "key": "water",
      "label": "Vízellátás (csapadék, vízmérleg)",
      "short": "Vízellátás",
-     "t_ha": 0.248,
-     "pct": 4.2
+     "t_ha": 0.253,
+     "pct": 4.3
     },
     {
      "key": "heat",
@@ -73,18 +73,18 @@
      "key": "temp",
      "label": "Hőmérséklet, fejlődési ütem",
      "short": "Hőmérséklet",
-     "t_ha": -0.012,
+     "t_ha": -0.013,
      "pct": -0.2
     },
     {
      "key": "frost",
      "label": "Téli fagy",
      "short": "Téli fagy",
-     "t_ha": 0.006,
+     "t_ha": 0.007,
      "pct": 0.1
     }
    ],
-   "weather_total_pct": 4.1,
+   "weather_total_pct": 4.2,
    "baseline_shift_pct": -2.4,
    "note": "a modell időjárási tagjainak pontos bontása a szokásos szint százalékában; az 'alapszint' a modell és a naiv trend alapszintjének különbsége"
   },
@@ -96,108 +96,108 @@
   }
  },
  "scenarios": {
-  "method": "27 analóg év tényleges időjárása a hátralévő 189 napra",
-  "remaining_days": 189,
+  "method": "27 analóg év tényleges időjárása a hátralévő 188 napra",
+  "remaining_days": 188,
   "national": {
    "p10": 5.65,
-   "p50": 5.98,
+   "p50": 5.99,
    "p90": 6.23
   },
   "counties": {
    "HU120": {
     "p10": 5.03,
-    "p50": 5.53,
-    "p90": 5.78
+    "p50": 5.51,
+    "p90": 5.77
    },
    "HU211": {
     "p10": 6.0,
     "p50": 6.39,
-    "p90": 6.68
+    "p90": 6.72
    },
    "HU212": {
-    "p10": 5.68,
-    "p50": 5.88,
-    "p90": 6.21
+    "p10": 5.69,
+    "p50": 5.91,
+    "p90": 6.24
    },
    "HU213": {
-    "p10": 5.05,
-    "p50": 5.39,
-    "p90": 5.76
+    "p10": 5.04,
+    "p50": 5.4,
+    "p90": 5.73
    },
    "HU221": {
-    "p10": 5.35,
+    "p10": 5.33,
     "p50": 5.77,
-    "p90": 6.02
+    "p90": 5.98
    },
    "HU222": {
-    "p10": 5.68,
-    "p50": 6.08,
-    "p90": 6.39
+    "p10": 5.67,
+    "p50": 6.04,
+    "p90": 6.36
    },
    "HU223": {
-    "p10": 5.82,
-    "p50": 6.32,
-    "p90": 6.63
+    "p10": 5.81,
+    "p50": 6.33,
+    "p90": 6.58
    },
    "HU231": {
-    "p10": 6.6,
-    "p50": 6.96,
-    "p90": 7.22
+    "p10": 6.63,
+    "p50": 7.01,
+    "p90": 7.26
    },
    "HU232": {
     "p10": 6.03,
-    "p50": 6.57,
+    "p50": 6.58,
     "p90": 6.85
    },
    "HU233": {
     "p10": 6.45,
     "p50": 6.89,
-    "p90": 7.18
+    "p90": 7.2
    },
    "HU311": {
     "p10": 5.36,
     "p50": 5.86,
-    "p90": 6.22
+    "p90": 6.23
    },
    "HU312": {
-    "p10": 5.05,
+    "p10": 5.06,
     "p50": 5.51,
-    "p90": 5.7
+    "p90": 5.71
    },
    "HU313": {
     "p10": 4.82,
     "p50": 5.25,
-    "p90": 5.47
+    "p90": 5.49
    },
    "HU321": {
-    "p10": 5.82,
+    "p10": 5.81,
     "p50": 6.15,
-    "p90": 6.46
+    "p90": 6.47
    },
    "HU322": {
     "p10": 5.01,
     "p50": 5.42,
-    "p90": 5.73
+    "p90": 5.72
    },
    "HU323": {
     "p10": 5.2,
-    "p50": 5.74,
-    "p90": 6.05
+    "p50": 5.73,
+    "p90": 6.04
    },
    "HU331": {
-    "p10": 5.61,
-    "p50": 6.14,
-    "p90": 6.4
+    "p10": 5.6,
+    "p50": 6.09,
+    "p90": 6.36
    },
    "HU332": {
     "p10": 5.62,
-    "p50": 5.87,
-    "p90": 6.17
+    "p50": 5.88,
+    "p90": 6.22
    },
    "HU333": {
     "p10": 5.32,
     "p50": 5.72,
-    "p90": 6.0
+    "p90": 6.01
    }
   },
   "analogs": {
@@ -208,17 +208,17 @@
     },
     {
      "year": 2012,
-     "t_ha": 5.49
+     "t_ha": 5.5
     },
     {
      "year": 2010,
-     "t_ha": 5.6
+     "t_ha": 5.61
     }
    ],
    "best": [
     {
      "year": 2008,
-     "t_ha": 6.38
+     "t_ha": 6.39
     },
     {
      "year": 2004,
@@ -226,7 +226,7 @@
     },
     {
      "year": 2001,
-     "t_ha": 6.29
+     "t_ha": 6.3
     }
    ]
   }
@@ -240,73 +240,73 @@
    "low": null,
    "high": null,
    "weather_todate": {
-    "prec_total_mm": 155.1,
-    "wb_total_mm": 66.9,
+    "prec_total_mm": 156.8,
+    "wb_total_mm": 68.4,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 525.0,
+    "gdd_total": 527.0,
     "station_prec_mm": 145.6,
     "station_n": 5,
-    "station_model_mm": 155.4
+    "station_model_mm": 156.9
    },
    "note": "nincs becslés — elhanyagolható termőterület"
   },
   {
    "nuts_id": "HU120",
    "county_name": "Pest",
-   "predicted_yield_t_ha": 5.41,
-   "anomaly_pct": 0.6,
+   "predicted_yield_t_ha": 5.4,
+   "anomaly_pct": 0.4,
    "low": 4.52,
-   "high": 6.29,
+   "high": 6.28,
    "weather_todate": {
-    "prec_total_mm": 160.2,
-    "wb_total_mm": 71.6,
+    "prec_total_mm": 161.4,
+    "wb_total_mm": 72.5,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 490.0,
+    "gdd_total": 492.0,
     "station_prec_mm": 137.7,
     "station_n": 20,
-    "station_model_mm": 159.8
+    "station_model_mm": 161.4
    },
-   "value_bn_huf": 20.1,
+   "value_bn_huf": 20.0,
    "trend_gap_bn_huf": 0.1
   },
   {
    "nuts_id": "HU211",
    "county_name": "Fejér",
-   "predicted_yield_t_ha": 6.32,
-   "anomaly_pct": -0.2,
-   "low": 5.48,
-   "high": 7.15,
+   "predicted_yield_t_ha": 6.33,
+   "anomaly_pct": 0.0,
+   "low": 5.49,
+   "high": 7.17,
    "weather_todate": {
-    "prec_total_mm": 161.4,
-    "wb_total_mm": 69.0,
+    "prec_total_mm": 162.3,
+    "wb_total_mm": 69.4,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 536.0,
+    "gdd_total": 539.0,
     "station_prec_mm": 152.9,
     "station_n": 9,
-    "station_model_mm": 161.7
+    "station_model_mm": 162.4
    },
    "value_bn_huf": 33.0,
-   "trend_gap_bn_huf": -0.1
+   "trend_gap_bn_huf": 0.0
   },
   {
    "nuts_id": "HU212",
    "county_name": "Komárom-Esztergom",
-   "predicted_yield_t_ha": 5.86,
-   "anomaly_pct": -1.1,
-   "low": 5.04,
-   "high": 6.67,
+   "predicted_yield_t_ha": 5.88,
+   "anomaly_pct": -0.7,
+   "low": 5.06,
+   "high": 6.7,
    "weather_todate": {
-    "prec_total_mm": 157.3,
-    "wb_total_mm": 64.5,
+    "prec_total_mm": 154.2,
+    "wb_total_mm": 61.1,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 499.0,
+    "gdd_total": 501.0,
     "station_prec_mm": 154.7,
     "station_n": 4,
-    "station_model_mm": 157.1
+    "station_model_mm": 154.4
    },
    "value_bn_huf": 8.7,
    "trend_gap_bn_huf": -0.1
@@ -314,19 +314,19 @@
   {
    "nuts_id": "HU213",
    "county_name": "Veszprém",
-   "predicted_yield_t_ha": 5.37,
-   "anomaly_pct": -0.9,
+   "predicted_yield_t_ha": 5.36,
+   "anomaly_pct": -1.1,
    "low": 4.63,
-   "high": 6.12,
+   "high": 6.1,
    "weather_todate": {
-    "prec_total_mm": 160.7,
-    "wb_total_mm": 78.7,
+    "prec_total_mm": 161.3,
+    "wb_total_mm": 79.1,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 446.0,
+    "gdd_total": 448.0,
     "station_prec_mm": 158.1,
     "station_n": 9,
-    "station_model_mm": 160.1
+    "station_model_mm": 161.5
    },
    "value_bn_huf": 10.2,
    "trend_gap_bn_huf": -0.1
@@ -334,59 +334,59 @@
   {
    "nuts_id": "HU221",
    "county_name": "Győr-Moson-Sopron",
-   "predicted_yield_t_ha": 5.73,
-   "anomaly_pct": -3.1,
+   "predicted_yield_t_ha": 5.72,
+   "anomaly_pct": -3.3,
    "low": 4.96,
-   "high": 6.51,
+   "high": 6.49,
    "weather_todate": {
-    "prec_total_mm": 132.0,
-    "wb_total_mm": 30.7,
+    "prec_total_mm": 131.5,
+    "wb_total_mm": 29.9,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 553.0,
+    "gdd_total": 555.0,
     "station_prec_mm": 116.0,
     "station_n": 19,
-    "station_model_mm": 132.1
+    "station_model_mm": 131.6
    },
-   "value_bn_huf": 27.3,
+   "value_bn_huf": 27.1,
    "trend_gap_bn_huf": -0.9
   },
   {
    "nuts_id": "HU222",
    "county_name": "Vas",
-   "predicted_yield_t_ha": 6.03,
-   "anomaly_pct": -2.0,
-   "low": 5.26,
-   "high": 6.8,
+   "predicted_yield_t_ha": 6.02,
+   "anomaly_pct": -2.1,
+   "low": 5.25,
+   "high": 6.79,
    "weather_todate": {
-    "prec_total_mm": 142.2,
-    "wb_total_mm": 56.5,
+    "prec_total_mm": 141.8,
+    "wb_total_mm": 55.7,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 515.0,
+    "gdd_total": 516.0,
     "station_prec_mm": 133.6,
     "station_n": 8,
-    "station_model_mm": 142.5
+    "station_model_mm": 141.9
    },
-   "value_bn_huf": 18.8,
+   "value_bn_huf": 18.7,
    "trend_gap_bn_huf": -0.4
   },
   {
    "nuts_id": "HU223",
    "county_name": "Zala",
-   "predicted_yield_t_ha": 6.23,
-   "anomaly_pct": -0.6,
-   "low": 5.47,
-   "high": 6.99,
+   "predicted_yield_t_ha": 6.22,
+   "anomaly_pct": -0.8,
+   "low": 5.46,
+   "high": 6.98,
    "weather_todate": {
-    "prec_total_mm": 161.4,
-    "wb_total_mm": 77.3,
+    "prec_total_mm": 162.9,
+    "wb_total_mm": 78.4,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 525.0,
+    "gdd_total": 524.0,
     "station_prec_mm": 161.1,
     "station_n": 9,
-    "station_model_mm": 161.2
+    "station_model_mm": 163.0
    },
    "value_bn_huf": 12.3,
    "trend_gap_bn_huf": -0.1
@@ -394,59 +394,59 @@
   {
    "nuts_id": "HU231",
    "county_name": "Baranya",
-   "predicted_yield_t_ha": 6.92,
-   "anomaly_pct": 2.4,
-   "low": 6.08,
-   "high": 7.75,
+   "predicted_yield_t_ha": 6.96,
+   "anomaly_pct": 3.0,
+   "low": 6.12,
+   "high": 7.8,
    "weather_todate": {
-    "prec_total_mm": 236.4,
-    "wb_total_mm": 149.8,
+    "prec_total_mm": 231.8,
+    "wb_total_mm": 144.5,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 534.0,
+    "gdd_total": 539.0,
     "station_prec_mm": 199.6,
     "station_n": 10,
-    "station_model_mm": 236.4
+    "station_model_mm": 231.8
    },
-   "value_bn_huf": 26.7,
-   "trend_gap_bn_huf": 0.6
+   "value_bn_huf": 26.8,
+   "trend_gap_bn_huf": 0.8
   },
   {
    "nuts_id": "HU232",
    "county_name": "Somogy",
    "predicted_yield_t_ha": 6.49,
-   "anomaly_pct": 2.0,
-   "low": 5.68,
-   "high": 7.29,
+   "anomaly_pct": 2.1,
+   "low": 5.69,
+   "high": 7.3,
    "weather_todate": {
-    "prec_total_mm": 201.1,
-    "wb_total_mm": 113.4,
+    "prec_total_mm": 202.4,
+    "wb_total_mm": 114.0,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 531.0,
+    "gdd_total": 537.0,
     "station_prec_mm": 173.4,
     "station_n": 11,
-    "station_model_mm": 201.2
+    "station_model_mm": 202.5
    },
-   "value_bn_huf": 27.8,
-   "trend_gap_bn_huf": 0.5
+   "value_bn_huf": 27.7,
+   "trend_gap_bn_huf": 0.6
   },
   {
    "nuts_id": "HU233",
    "county_name": "Tolna",
-   "predicted_yield_t_ha": 6.84,
-   "anomaly_pct": 2.5,
-   "low": 6.03,
-   "high": 7.65,
+   "predicted_yield_t_ha": 6.86,
+   "anomaly_pct": 2.7,
+   "low": 6.04,
+   "high": 7.68,
    "weather_todate": {
-    "prec_total_mm": 208.9,
-    "wb_total_mm": 119.1,
+    "prec_total_mm": 209.2,
+    "wb_total_mm": 118.7,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 519.0,
+    "gdd_total": 521.0,
     "station_prec_mm": 173.2,
     "station_n": 8,
-    "station_model_mm": 208.9
+    "station_model_mm": 209.2
    },
    "value_bn_huf": 27.5,
    "trend_gap_bn_huf": 0.7
@@ -454,19 +454,19 @@
   {
    "nuts_id": "HU311",
    "county_name": "Borsod-Abaúj-Zemplén",
-   "predicted_yield_t_ha": 5.82,
-   "anomaly_pct": 0.4,
-   "low": 5.0,
+   "predicted_yield_t_ha": 5.83,
+   "anomaly_pct": 0.5,
+   "low": 5.01,
    "high": 6.64,
    "weather_todate": {
-    "prec_total_mm": 150.7,
-    "wb_total_mm": 65.0,
+    "prec_total_mm": 151.9,
+    "wb_total_mm": 65.7,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 487.0,
-    "station_prec_mm": 137.9,
-    "station_n": 24,
-    "station_model_mm": 150.9
+    "gdd_total": 489.0,
+    "station_prec_mm": 139.2,
+    "station_n": 23,
+    "station_model_mm": 151.9
    },
    "value_bn_huf": 25.4,
    "trend_gap_bn_huf": 0.1
@@ -474,19 +474,19 @@
   {
    "nuts_id": "HU312",
    "county_name": "Heves",
-   "predicted_yield_t_ha": 5.39,
+   "predicted_yield_t_ha": 5.4,
    "anomaly_pct": -0.1,
    "low": 4.49,
    "high": 6.3,
    "weather_todate": {
-    "prec_total_mm": 160.4,
-    "wb_total_mm": 74.2,
+    "prec_total_mm": 159.0,
+    "wb_total_mm": 72.3,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 509.0,
+    "gdd_total": 512.0,
     "station_prec_mm": 142.7,
     "station_n": 9,
-    "station_model_mm": 160.6
+    "station_model_mm": 159.0
    },
    "value_bn_huf": 15.9,
    "trend_gap_bn_huf": -0.0
@@ -496,17 +496,17 @@
    "county_name": "Nógrád",
    "predicted_yield_t_ha": 5.2,
    "anomaly_pct": -0.8,
-   "low": 4.32,
-   "high": 6.07,
+   "low": 4.33,
+   "high": 6.08,
    "weather_todate": {
-    "prec_total_mm": 147.4,
-    "wb_total_mm": 64.9,
+    "prec_total_mm": 148.7,
+    "wb_total_mm": 65.7,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 417.0,
+    "gdd_total": 419.0,
     "station_prec_mm": 133.5,
     "station_n": 7,
-    "station_model_mm": 147.7
+    "station_model_mm": 148.8
    },
    "value_bn_huf": 5.7,
    "trend_gap_bn_huf": -0.0
@@ -515,58 +515,58 @@
    "nuts_id": "HU321",
    "county_name": "Hajdú-Bihar",
    "predicted_yield_t_ha": 6.11,
-   "anomaly_pct": 1.4,
+   "anomaly_pct": 1.5,
    "low": 5.16,
    "high": 7.06,
    "weather_todate": {
-    "prec_total_mm": 185.8,
-    "wb_total_mm": 102.8,
+    "prec_total_mm": 185.4,
+    "wb_total_mm": 101.9,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 520.0,
-    "station_prec_mm": 160.5,
+    "gdd_total": 524.0,
+    "station_prec_mm": 160.6,
     "station_n": 16,
-    "station_model_mm": 185.9
+    "station_model_mm": 185.4
    },
-   "value_bn_huf": 30.8,
-   "trend_gap_bn_huf": 0.4
+   "value_bn_huf": 30.7,
+   "trend_gap_bn_huf": 0.5
   },
   {
    "nuts_id": "HU322",
    "county_name": "Jász-Nagykun-Szolnok",
-   "predicted_yield_t_ha": 5.36,
-   "anomaly_pct": 1.7,
+   "predicted_yield_t_ha": 5.37,
+   "anomaly_pct": 1.8,
    "low": 4.47,
    "high": 6.27,
    "weather_todate": {
-    "prec_total_mm": 183.8,
-    "wb_total_mm": 91.6,
+    "prec_total_mm": 185.0,
+    "wb_total_mm": 92.2,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 549.0,
+    "gdd_total": 552.0,
     "station_prec_mm": 166.8,
     "station_n": 17,
-    "station_model_mm": 183.8
+    "station_model_mm": 185.0
    },
-   "value_bn_huf": 44.2,
-   "trend_gap_bn_huf": 0.7
+   "value_bn_huf": 44.1,
+   "trend_gap_bn_huf": 0.8
   },
   {
    "nuts_id": "HU323",
    "county_name": "Szabolcs-Szatmár-Bereg",
    "predicted_yield_t_ha": 5.64,
-   "anomaly_pct": 0.7,
+   "anomaly_pct": 0.8,
    "low": 4.77,
    "high": 6.51,
    "weather_todate": {
-    "prec_total_mm": 181.2,
-    "wb_total_mm": 91.1,
+    "prec_total_mm": 182.5,
+    "wb_total_mm": 91.9,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 509.0,
-    "station_prec_mm": 149.7,
-    "station_n": 18,
-    "station_model_mm": 181.1
+    "gdd_total": 511.0,
+    "station_prec_mm": 151.3,
+    "station_n": 17,
+    "station_model_mm": 182.5
    },
    "value_bn_huf": 11.6,
    "trend_gap_bn_huf": 0.1
@@ -574,61 +574,61 @@
   {
    "nuts_id": "HU331",
    "county_name": "Bács-Kiskun",
-   "predicted_yield_t_ha": 6.06,
-   "anomaly_pct": 2.8,
-   "low": 5.3,
-   "high": 6.82,
+   "predicted_yield_t_ha": 6.03,
+   "anomaly_pct": 2.3,
+   "low": 5.28,
+   "high": 6.78,
    "weather_todate": {
-    "prec_total_mm": 203.7,
-    "wb_total_mm": 109.4,
+    "prec_total_mm": 201.1,
+    "wb_total_mm": 105.9,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 554.0,
-    "station_prec_mm": 158.1,
-    "station_n": 17,
-    "station_model_mm": 203.7
+    "gdd_total": 557.0,
+    "station_prec_mm": 157.6,
+    "station_n": 16,
+    "station_model_mm": 201.1
    },
-   "value_bn_huf": 32.5,
-   "trend_gap_bn_huf": 0.9
+   "value_bn_huf": 32.2,
+   "trend_gap_bn_huf": 0.7
   },
   {
    "nuts_id": "HU332",
    "county_name": "Békés",
-   "predicted_yield_t_ha": 5.88,
-   "anomaly_pct": 1.3,
-   "low": 4.99,
-   "high": 6.77,
+   "predicted_yield_t_ha": 5.9,
+   "anomaly_pct": 1.8,
+   "low": 5.01,
+   "high": 6.8,
    "weather_todate": {
-    "prec_total_mm": 200.5,
-    "wb_total_mm": 106.6,
+    "prec_total_mm": 194.2,
+    "wb_total_mm": 99.6,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 587.0,
+    "gdd_total": 591.0,
     "station_prec_mm": 170.5,
     "station_n": 22,
-    "station_model_mm": 200.5
+    "station_model_mm": 194.2
    },
-   "value_bn_huf": 52.2,
-   "trend_gap_bn_huf": 0.7
+   "value_bn_huf": 52.3,
+   "trend_gap_bn_huf": 0.9
   },
   {
    "nuts_id": "HU333",
    "county_name": "Csongrád-Csanád",
-   "predicted_yield_t_ha": 5.66,
-   "anomaly_pct": 2.0,
-   "low": 4.75,
-   "high": 6.58,
+   "predicted_yield_t_ha": 5.67,
+   "anomaly_pct": 2.1,
+   "low": 4.76,
+   "high": 6.59,
    "weather_todate": {
-    "prec_total_mm": 188.5,
-    "wb_total_mm": 97.9,
+    "prec_total_mm": 183.8,
+    "wb_total_mm": 92.5,
     "heat_days": 0,
     "frost_days_winter": 0,
-    "gdd_total": 566.0,
+    "gdd_total": 570.0,
     "station_prec_mm": 171.3,
     "station_n": 13,
-    "station_model_mm": 188.5
+    "station_model_mm": 183.8
    },
-   "value_bn_huf": 28.6,
+   "value_bn_huf": 28.5,
    "trend_gap_bn_huf": 0.6
   }
  ],
