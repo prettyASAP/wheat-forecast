@@ -1,7 +1,7 @@
 {
  "crop": "napraforgó",
  "crop_year": 2026,
- "updated_at": "2026-12-21",
+ "updated_at": "2026-12-22",
  "weather_known_until": "2026-09-30",
  "weather_observed_until": "2026-09-30",
  "season_start": "2026-04-01",
@@ -24,7 +24,7 @@
   "weights": "Európai Bizottság becslése",
   "model_error_pct": 12.6,
   "value": {
-   "price_huf_per_t": 192560,
+   "price_huf_per_t": 192600,
    "price_year": 2026,
    "price_phrase": "a 2026. nov. 16. és dec. 13. közötti termelői átlagáron",
    "area_ha": 783500,
@@ -32,7 +32,7 @@
    "production_mt": 1.5,
    "production_value_bn_huf": 288.2,
    "trend_gap_bn_huf": -147.9,
-   "note": "ár: hagyományos napraforgómag termelői ára, 4 jegyzett hét átlaga (2026-11-16 – 2026-12-13), 526.15 EUR/t × 365.98 Ft/EUR (MNB hivatalos középárfolyam, 2026-12-18); termés és terület: az Európai Bizottság becslése"
+   "note": "ár: hagyományos napraforgómag termelői ára, 4 jegyzett hét átlaga (2026-11-16 – 2026-12-13), 526.15 EUR/t × 366.06 Ft/EUR (MNB hivatalos középárfolyam, 2026-12-21); termés és terület: az Európai Bizottság becslése"
   },
   "actual": {
    "source": "EU",
